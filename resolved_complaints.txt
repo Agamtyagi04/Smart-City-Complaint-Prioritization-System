@@ -1,0 +1,36 @@
+Complaint ID: 1
+Name: agam
+Type: Fire Hazard
+Zone: ghaziabad
+Urgency: 5
+Priority: 10
+Description: fire in bulding
+Resolved At: Sat Sep 20 19:37:10 2025
+---------------------------------------
+Complaint ID: 2
+Name: tyagi
+Type: water Leakage
+Zone: ghaziabad
+Urgency: 3
+Priority: 3
+Description: water leakage of pipe
+Resolved At: Sat Sep 20 19:37:58 2025
+---------------------------------------
+Complaint ID: 1
+Name: agam
+Type: fire hazard
+Zone: up
+Urgency: 10
+Priority: 10
+Description: fire in the bulding
+Resolved At: Sun Sep 21 10:06:48 2025
+---------------------------------------
+Complaint ID: 2
+Name: tyagi
+Type: watre leakage
+Zone: up
+Urgency: 5
+Priority: 5
+Description: watre leakage
+Resolved At: Sun Sep 21 10:07:23 2025
+---------------------------------------
